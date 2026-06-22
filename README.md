@@ -1,1 +1,1 @@
-# projust-midterms
+# midterms
