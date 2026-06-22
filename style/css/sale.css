@@ -10,7 +10,7 @@
       color: #222;
   }
 
-  /* Header */
+
 
   header {
       display: flex;
@@ -36,13 +36,13 @@
       font-weight: 500;
   }
 
-  /* Hero */
+
 
   .hero {
       height: 85vh;
       background:
           linear-gradient(rgba(0, 0, 0, .3), rgba(0, 0, 0, .3)),
-          url('../image/men.jpg');
+          url('../image/2both.webp');
       background-size: cover;
       background-position: center;
       display: flex;
@@ -75,7 +75,7 @@
       cursor: pointer;
   }
 
-  /* Categories */
+
 
   .categories {
       padding: 80px 8%;
@@ -120,7 +120,7 @@
       font-size: 28px;
   }
 
-  /* Product */
+
 
   .products {
       padding: 20px 8% 80px;
@@ -189,7 +189,7 @@
       color: white;
   }
 
-  /* Newsletter */
+  /* NEWSLETTER */
 
   .newsletter {
       background: #111;
@@ -223,7 +223,7 @@
   }
 
 
-  /* Mobile */
+
 
   @media(max-width:768px) {
 
