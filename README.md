@@ -1,7 +1,1 @@
-# projuct-midterms
-# Projust-midterms
-# Projust-midterms
-# Projust-midterms
-# Projust-midterms
-# Projust-midterms
-# Projust-midterms
+# projust-midterms
